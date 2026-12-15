@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "simDay": 142,
-  "lastWake": "2026-12-12T01:12:22.922Z",
+  "simDay": 144,
+  "lastWake": "2026-12-15T04:33:21.433Z",
   "namePool": {
     "it": [
       "Sofia",
@@ -31,8 +31,8 @@
     ]
   },
   "today": {
-    "simDay": 142,
-    "generatedAt": "2026-12-12T01:12:22.922Z",
+    "simDay": 144,
+    "generatedAt": "2026-12-15T04:33:21.433Z",
     "locked": true,
     "townMood": "an ordinary day",
     "townSummary": "The town completed another ordinary wake cycle.",
@@ -41,232 +41,10 @@
   },
   "agents": [
     {
-      "id": "it-davide-muvhkp2m",
-      "name": "Davide",
-      "lang": "it",
-      "ageDays": 54,
-      "stage": "elder",
-      "home": "home_davide",
-      "job": null,
-      "personality": "a blank slate — still discovering who they are",
-      "memoryDigest": "Born into the town after Davide's death.",
-      "aspirations": [],
-      "gossip": [],
-      "relationships": {},
-      "lifeHistory": [
-        {
-          "simDay": 88,
-          "type": "birth",
-          "summary": "Born into home_davide."
-        },
-        {
-          "simDay": 88,
-          "type": "daily_update",
-          "summary": "A newborn's first quiet day."
-        },
-        {
-          "simDay": 90,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 92,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 94,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 96,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 98,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 100,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 102,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 104,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 106,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 108,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 110,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 112,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 114,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 116,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 118,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 120,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 122,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 124,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 126,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 128,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 130,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 132,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 134,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 136,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 138,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 140,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        },
-        {
-          "simDay": 142,
-          "type": "daily_update",
-          "summary": "A quiet and ordinary day."
-        }
-      ],
-      "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
-        "locked": true,
-        "mood": "neutral",
-        "daySummary": "A quiet and ordinary day.",
-        "privateDevelopments": [],
-        "gossipToShare": [],
-        "schedule": [
-          {
-            "start": "06:30",
-            "end": "08:00",
-            "location": "home",
-            "activity": "Morning routine and breakfast",
-            "status": "planned",
-            "eventId": null
-          },
-          {
-            "start": "08:00",
-            "end": "12:00",
-            "location": "town_square",
-            "activity": "Spending time in town",
-            "status": "planned",
-            "eventId": null
-          },
-          {
-            "start": "12:00",
-            "end": "13:00",
-            "location": "market",
-            "activity": "Lunch",
-            "status": "planned",
-            "eventId": null
-          },
-          {
-            "start": "13:00",
-            "end": "17:00",
-            "location": "town_square",
-            "activity": "Spending time in town",
-            "status": "planned",
-            "eventId": null
-          },
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "location": "town_square",
-            "activity": "Free time",
-            "status": "planned",
-            "eventId": null
-          },
-          {
-            "start": "19:00",
-            "end": "23:00",
-            "location": "home",
-            "activity": "Dinner and evening at home",
-            "status": "planned",
-            "eventId": null
-          }
-        ],
-        "sharedEventIds": []
-      }
-    },
-    {
       "id": "it-chiara-mv13e1r1",
       "name": "Chiara",
       "lang": "it",
-      "ageDays": 52,
+      "ageDays": 54,
       "stage": "elder",
       "home": "home_chiara",
       "job": null,
@@ -415,12 +193,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -483,8 +266,8 @@
       "id": "it-giulia-mv850oll",
       "name": "Giulia",
       "lang": "it",
-      "ageDays": 48,
-      "stage": "senior",
+      "ageDays": 50,
+      "stage": "elder",
       "home": "home_luca",
       "job": null,
       "personality": "a blank slate — still discovering who they are",
@@ -622,12 +405,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -690,7 +478,7 @@
       "id": "hi-ananya-mvaz9hfr",
       "name": "Ananya",
       "lang": "hi",
-      "ageDays": 46,
+      "ageDays": 48,
       "stage": "senior",
       "home": "home_priya",
       "job": null,
@@ -824,12 +612,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -892,8 +685,8 @@
       "id": "it-marco-mvi5f3ox",
       "name": "Marco",
       "lang": "it",
-      "ageDays": 42,
-      "stage": "full_adult",
+      "ageDays": 44,
+      "stage": "senior",
       "home": "home_matteo",
       "job": null,
       "personality": "a blank slate — still discovering who they are",
@@ -1016,12 +809,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1084,7 +882,7 @@
       "id": "hi-priya-mvpdm6hq",
       "name": "Priya",
       "lang": "hi",
-      "ageDays": 38,
+      "ageDays": 40,
       "stage": "full_adult",
       "home": "home_meera",
       "job": null,
@@ -1198,12 +996,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1266,7 +1069,7 @@
       "id": "it-matteo-mvs8hu6y",
       "name": "Matteo",
       "lang": "it",
-      "ageDays": 36,
+      "ageDays": 38,
       "stage": "full_adult",
       "home": "home_sofia",
       "job": null,
@@ -1375,12 +1178,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1443,7 +1251,7 @@
       "id": "hi-kiran-mvzk45g4",
       "name": "Kiran",
       "lang": "hi",
-      "ageDays": 32,
+      "ageDays": 34,
       "stage": "full_adult",
       "home": "home_kiran",
       "job": null,
@@ -1542,12 +1350,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1610,7 +1423,7 @@
       "id": "it-rosa-mwcatfhf",
       "name": "Rosa",
       "lang": "it",
-      "ageDays": 26,
+      "ageDays": 28,
       "stage": "young_adult",
       "home": "home_lucia",
       "job": null,
@@ -1694,12 +1507,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1762,7 +1580,7 @@
       "id": "hi-neha-mwf5sr6i",
       "name": "Neha",
       "lang": "hi",
-      "ageDays": 24,
+      "ageDays": 26,
       "stage": "young_adult",
       "home": "home_raj",
       "job": null,
@@ -1841,12 +1659,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -1909,7 +1732,7 @@
       "id": "it-elena-mwmd7h1k",
       "name": "Elena",
       "lang": "it",
-      "ageDays": 20,
+      "ageDays": 22,
       "stage": "young_adult",
       "home": "home_paolo",
       "job": null,
@@ -1978,12 +1801,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2046,7 +1874,7 @@
       "id": "hi-vikram-mwtoocv5",
       "name": "Vikram",
       "lang": "hi",
-      "ageDays": 16,
+      "ageDays": 18,
       "stage": "young_adult",
       "home": "home_devika",
       "job": null,
@@ -2105,12 +1933,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2173,7 +2006,7 @@
       "id": "it-sofia-mwza3wzk",
       "name": "Sofia",
       "lang": "it",
-      "ageDays": 12,
+      "ageDays": 14,
       "stage": "teen",
       "home": "home_elena",
       "job": null,
@@ -2222,12 +2055,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2290,7 +2128,7 @@
       "id": "it-paolo-mx7dl564",
       "name": "Paolo",
       "lang": "it",
-      "ageDays": 8,
+      "ageDays": 10,
       "stage": "teen",
       "home": "home_marco",
       "job": null,
@@ -2329,12 +2167,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2397,8 +2240,8 @@
       "id": "it-luca-mx97m79y",
       "name": "Luca",
       "lang": "it",
-      "ageDays": 6,
-      "stage": "kid",
+      "ageDays": 8,
+      "stage": "teen",
       "home": "home_giulia",
       "job": null,
       "personality": "a blank slate — still discovering who they are",
@@ -2431,12 +2274,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2499,7 +2347,7 @@
       "id": "hi-devika-mxgqmv8i",
       "name": "Devika",
       "lang": "hi",
-      "ageDays": 2,
+      "ageDays": 4,
       "stage": "kid",
       "home": "home_arjun",
       "job": null,
@@ -2523,12 +2371,17 @@
           "simDay": 142,
           "type": "daily_update",
           "summary": "A quiet and ordinary day."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A quiet and ordinary day."
         }
       ],
       "today": {
-        "simDay": 142,
-        "dateKey": "sim-142",
-        "generatedAt": "2026-12-12T01:12:22.922Z",
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
         "locked": true,
         "mood": "neutral",
         "daySummary": "A quiet and ordinary day.",
@@ -2586,8 +2439,71 @@
         ],
         "sharedEventIds": []
       }
+    },
+    {
+      "id": "it-tommaso-mxo7hrfd",
+      "name": "Tommaso",
+      "lang": "it",
+      "ageDays": 0,
+      "stage": "kid",
+      "home": "home_davide",
+      "job": null,
+      "personality": "a blank slate — still discovering who they are",
+      "memoryDigest": "Born into the town after Davide's death.",
+      "aspirations": [],
+      "gossip": [],
+      "relationships": {},
+      "lifeHistory": [
+        {
+          "simDay": 144,
+          "type": "birth",
+          "summary": "Born into home_davide."
+        },
+        {
+          "simDay": 144,
+          "type": "daily_update",
+          "summary": "A newborn's first quiet day."
+        }
+      ],
+      "today": {
+        "simDay": 144,
+        "dateKey": "sim-144",
+        "generatedAt": "2026-12-15T04:33:21.433Z",
+        "locked": true,
+        "mood": "newborn",
+        "daySummary": "A newborn's first quiet day.",
+        "privateDevelopments": [],
+        "gossipToShare": [],
+        "schedule": [
+          {
+            "start": "00:00",
+            "end": "23:59",
+            "location": "home",
+            "activity": "Being cared for at home",
+            "status": "planned",
+            "eventId": null
+          }
+        ],
+        "sharedEventIds": []
+      }
     }
   ],
-  "lastDeaths": [],
-  "lastBirths": []
+  "lastDeaths": [
+    {
+      "id": "it-davide-muvhkp2m",
+      "name": "Davide",
+      "lang": "it",
+      "ageDays": 56,
+      "simDay": 144
+    }
+  ],
+  "lastBirths": [
+    {
+      "id": "it-tommaso-mxo7hrfd",
+      "name": "Tommaso",
+      "lang": "it",
+      "home": "home_davide",
+      "simDay": 144
+    }
+  ]
 }
